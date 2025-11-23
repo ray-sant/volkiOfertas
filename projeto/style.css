@@ -1,0 +1,87 @@
+/* ----- ESTILOS GERAIS DA PÁGINA ----- */
+body {
+  margin: 0;
+  padding: 0;
+  background: #071426;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+/* Wrapper para centralizar tudo */
+.wrapper {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+/* Banner do topo */
+.top-banner {
+  background: #d62828;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Card principal */
+.card {
+  background: #0e1a2b;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Título */
+.card h1 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* Texto de destaque */
+.lead {
+  font-size: 14px;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+/* Área da imagem */
+.img-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* 🔥 AJUSTE DA IMAGEM (O QUE VOCÊ PEDIU) */
+.product {
+  width: 100%;
+  max-width: 200px; /* <<< ajuste do tamanho */
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* Botão */
+.cta {
+  display: block;
+  background: #39ff14; /* Verde neon */
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 14px 0;
+  border-radius: 30px;
+  margin: 15px 20px;
+  font-size: 16px;
+  text-shadow: 0 0 3px #fff;
+  box-shadow: 0 0 12px #39ff14, 0 0 25px #39ff14; /* Efeito neon */
+}
+
+/* Texto inferior */
+.members {
+  font-size: 14px;
+  margin-top: 10px;
+}
